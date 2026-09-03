@@ -2,11 +2,11 @@
 layout: default
 ---
 
-Welcome to the home page of the ACL Special Interest Group on Computational Morphology and Phonology (SIGMORPHON). We are a forum for exchanging news of recent research developments and other matters of interest in computational morphology and phonology.
+Welcome to the home page of the ACL Special Interest Group on Computational Morphology, Phonology, and Phonetics (SIGMORPHON). We are a forum for exchanging news of recent research developments and other matters of interest in computational linguistics at the lexical level and below
 
-**Workshops:** SIGMORPHON organizes a yearly workshop in computational morphology and phonology. The next meeting will be the 21st SIGMORPHON Workshop, TBA.
+**Workshops:** SIGMORPHON organizes a recurring thematic workshop. Our last meeting was the 22nd SIGMORPHON Workshop, held in Albuquerque, NM. We are aiming to hold our next workshop in 2027 (location TBD).
 
-**Shared tasks:** SIGMORPHON is currently accepting proposals for shared tasks.  Please see [the call](workshops/2024/call_for_tasks.md) for more information.
+**Shared tasks:** SIGMORPHON has previously held shared tasks in tandem with its workshops, but is not currently accepting proposals for our next workshop.
 
 ---
 
@@ -26,7 +26,7 @@ SIGMORPHON has the following office bearers:
 
 **President:**  [Garrett Nicolai](https://garrettnicolai.github.io/Garrett-Nicolai/)
 
-**Secretary:** [Miikka Silfverberg](https://mpsilfve.github.io/)
+**Secretary:** (unfilled)
 
 **At Large:**
 
